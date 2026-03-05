@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html, body {
+  min-height: 100%;
+  font-family: 'Inter', sans-serif;
+}
+body {
+  background: linear-gradient(135deg, #16182c 0%, #141624 100%), url('https://images.unsplash.com/photo-1465101162946-4377e57745c3?auto=format&fit=crop&w=1500&q=80');
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: #fff;
+}
+.glass-card {
+  background: rgba(255,255,255,0.08);
+  border-radius: 1.5rem;
+  box-shadow: 0 4px 24px #00d9ff33;
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255,255,255,0.07);
+  padding: 2rem;
+  transition: box-shadow 0.3s;
+}
+.glass-card:hover {
+  box-shadow: 0 6px 32px #00d9ff55;
+}
+.gradient-text {
+  background: linear-gradient(90deg, #30cfd0 0%, #330867 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
